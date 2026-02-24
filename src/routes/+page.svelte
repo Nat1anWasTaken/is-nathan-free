@@ -8,15 +8,15 @@
 </script>
 
 <svelte:head>
-	<title>Is nathan free?</title>
-	<meta name="description" content="Is Nathan Free?" />
+	<title>Nathan 免費嗎？</title>
+	<meta name="description" content="告訴你 Nathan 何時免費" />
 </svelte:head>
 
-<div class="min-h-screen bg-[#f5f7fb] text-slate-900">
-	<div class="mx-auto max-w-[1100px] px-4 pt-9 pb-8">
-		<header class="mb-5 text-center">
+<div class="h-dvh overflow-hidden bg-[#f5f7fb] text-slate-900">
+	<div class="mx-auto flex h-full min-h-0 max-w-[1100px] flex-col px-4 pt-6 pb-4 sm:pt-9 sm:pb-8">
+		<header class="mb-5 shrink-0 text-center">
 			<h1 class="m-0 text-[clamp(1.8rem,3.8vw,2.8rem)] leading-none font-extrabold text-slate-900">
-				Is Nathan Free?
+				Nathan 免費嗎？
 			</h1>
 		</header>
 
@@ -35,7 +35,9 @@
 				</p>
 			</GlassCard>
 		{:else}
-			<CalendarPanel {feeds} />
+			<div class="min-h-0 flex-1">
+				<CalendarPanel {feeds} />
+			</div>
 		{/if}
 	</div>
 </div>

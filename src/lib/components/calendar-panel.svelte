@@ -27,7 +27,8 @@
 		const calendar = new Calendar(calendarEl, {
 			plugins: [dayGridPlugin, timeGridPlugin, listPlugin, iCalendarPlugin],
 			initialView: 'dayGridMonth',
-			height: 'auto',
+			height: '100%',
+			expandRows: true,
 			nowIndicator: true,
 			headerToolbar: {
 				left: 'prev,next today',
@@ -60,8 +61,8 @@
 	});
 </script>
 
-<GlassCard className="p-3 sm:p-4">
-	<div class="mb-3 flex flex-wrap items-center justify-between gap-3" aria-live="polite">
+<GlassCard className="flex h-full min-h-0 flex-col p-3 sm:p-4">
+	<div class="mb-3 shrink-0 flex flex-wrap items-center justify-between gap-3" aria-live="polite">
 		<FeedLegend {feeds} />
 
 		<span class="text-sm text-slate-600">
@@ -73,9 +74,11 @@
 		</span>
 	</div>
 
-	<ErrorBanner errors={loadErrors} />
+	<div class="shrink-0">
+		<ErrorBanner errors={loadErrors} />
+	</div>
 
-	<div class="fc-theme-shell overflow-hidden rounded-xl">
-		<div bind:this={calendarEl}></div>
+	<div class="fc-theme-shell min-h-0 flex-1 overflow-hidden rounded-xl">
+		<div bind:this={calendarEl} class="h-full"></div>
 	</div>
 </GlassCard>
