@@ -1,0 +1,16 @@
+[
+	{
+		"id": "family",
+		"name": "Family",
+		"url": "https://calendar.google.com/calendar/ical/faec8c8f570eb4b60be0a91bae006685d1f48e1d58802f25d53f3a47d4dd0400%40group.calendar.google.com/public/basic.ics",
+		"color": "#0ea5e9",
+		"enabled": true
+	},
+	{
+		"id": "primary",
+		"name": "Primary",
+		"url": "https://calendar.google.com/calendar/ical/nelsan9789%40gmail.com/public/basic.ics",
+		"color": "#f97316",
+		"enabled": true
+	}
+]
