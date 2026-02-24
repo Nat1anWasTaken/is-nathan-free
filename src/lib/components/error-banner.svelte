@@ -14,7 +14,7 @@
 		<p class="m-0">
 			One or more feeds failed to load (invalid URL, auth issue, or upstream error):
 		</p>
-		{#each errors as error}
+		{#each errors as error, index (`${error}-${index}`)}
 			<p class="m-0">{error}</p>
 		{/each}
 	</div>

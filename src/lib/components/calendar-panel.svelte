@@ -62,7 +62,7 @@
 </script>
 
 <GlassCard className="flex h-full min-h-0 flex-col p-3 sm:p-4">
-	<div class="mb-3 shrink-0 flex flex-wrap items-center justify-between gap-3" aria-live="polite">
+	<div class="mb-3 flex shrink-0 flex-wrap items-center justify-between gap-3" aria-live="polite">
 		<FeedLegend {feeds} />
 
 		<span class="text-sm text-slate-600">
